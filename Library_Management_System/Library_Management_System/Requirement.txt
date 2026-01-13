@@ -1,0 +1,72 @@
+📌 Project Question: Library Management System
+
+Question:
+Design and implement a Library Management System in Java that allows librarians (or administrators) to manage books and members efficiently.
+
+Requirements:
+
+The system should maintain details of Books such as:
+
+Book ID (unique)
+
+Title
+
+Author
+
+Availability status
+
+The system should maintain details of Members such as:
+
+Member ID (unique)
+
+Name
+
+Membership type (Regular / Premium)
+
+List of borrowed books
+
+The system should provide the following operations:
+
+For Books:
+
+Add Book → Enter details and save a new book record.
+
+View Books → Display a list of all books with availability status.
+
+Search Book → Find a book by ID or title.
+
+Update Book → Modify details of an existing book.
+
+Delete Book → Remove a book record.
+
+For Members:
+
+Add Member → Enter details and save a new member record.
+
+View Members → Display a list of all members.
+
+Search Member → Find a member by ID or name.
+
+Update Member → Modify member details (e.g., name, membership type).
+
+Delete Member → Remove a member record.
+
+Borrow/Return Operations:
+
+Borrow Book → A member can borrow a book if it is available.
+
+Regular members can borrow max 2 books.
+
+Premium members can borrow max 5 books.
+
+Return Book → A member can return a borrowed book.
+
+View Borrowed Books → Display books currently borrowed by a member.
+
+Constraints / Notes:
+
+Use OOP concepts: Encapsulation, Abstraction, Inheritance, Polymorphism, and Composition.
+
+Implement a console-based menu system for user interaction.
+
+Ensure validation: check availability of books, borrow limits, and unique IDs.

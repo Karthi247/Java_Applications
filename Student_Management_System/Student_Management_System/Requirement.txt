@@ -1,0 +1,30 @@
+📌 Project Question: Student Management System
+
+Question:
+Design and implement a Student Management System in Java that allows administrators (or teachers) to manage student information efficiently.
+
+Requirements:
+
+The system should maintain details of students such as:
+
+Student ID (unique)
+
+Name
+
+Age
+
+Department / Course
+
+Email / Contact Number
+
+The system should provide the following operations:
+
+Add Student → Enter details and save a new student record.
+
+View Students → Display a list of all students.
+
+Search Student → Find a student by ID or name.
+
+Update Student → Modify details of an existing student.
+
+Delete Student → Remove a student record.
